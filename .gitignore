@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db-journal
+
+# Generated audio
+audio/decrypted/
+audio/received/
+audio/temp/
+
+# Private Keys
+keys/users/*_private.pem
+
+# Keep public keys
+!keys/users/*_public.pem
+
+# Windows
+Thumbs.db
